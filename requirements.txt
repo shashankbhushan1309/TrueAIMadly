@@ -1,0 +1,11 @@
+agno
+openai
+requests
+python-dotenv
+fastapi
+uvicorn
+streamlit
+google-genai
+pydantic
+groq
+python-multipart
